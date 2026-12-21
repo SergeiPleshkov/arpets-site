@@ -4,7 +4,7 @@ title: ArPets privacy policy
 
 # ArPets Privacy Policy
 
-Effective date: 2026-12-22
+Effective date: 2026-12-21
 
 ## Summary
 
