@@ -17,4 +17,4 @@ Please include your phone model and iOS version.
 ## Credits
 
 Developer: Siarhei Pliashkou.
-The Mossling, Moon Fox, Axolittle, Puffwing and Boltbot 3D models were generated with TRELLIS.2 (MIT). Built with DINOv3 (Meta, [DINOv3 License](licenses/DINOv3-LICENSE)).
+The Mossling, Moon Fox, Axolittle, Puffwing and Boltbot 3D models were generated with TRELLIS.2 (MIT). Built with DINOv3 (Meta, [DINOv3 License](licenses/dinov3/)).

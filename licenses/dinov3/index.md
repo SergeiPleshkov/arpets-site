@@ -1,6 +1,5 @@
 ---
 title: DINOv3 License
-permalink: /licenses/DINOv3-LICENSE
 ---
 
 # DINOv3 License
